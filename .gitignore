@@ -1,0 +1,16 @@
+.streamlit/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.idea/
+.vscode/
+*.ipynb_checkpoints
+.DS_Store
+*.log

@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+fpdf2
+requests
+openai
+scipy
+openpyxl

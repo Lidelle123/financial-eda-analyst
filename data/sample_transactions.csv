@@ -1,0 +1,201 @@
+date,description,category,type,amount,currency
+2024-01-01,Bank interest,Interest Income,income,747.9,EUR
+2024-01-02,Compliance certification,Legal & Compliance,expense,-3198.92,EUR
+2024-01-04,Monthly payroll — Sigma Partners staff,Salaries,expense,-12954.89,EUR
+2024-01-05,Technical consulting contract,Consulting Fees,income,14317.39,EUR
+2024-01-05,Bank interest,Interest Income,income,309.57,EUR
+2024-01-07,Team offsite — hotel,Travel & Events,expense,-1680.2,EUR
+2024-01-08,Bank interest,Interest Income,income,188.61,EUR
+2024-01-10,Salary disbursement,Salaries,expense,-14503.69,EUR
+2024-01-11,Bank interest,Interest Income,income,261.08,EUR
+2024-01-14,Investment return QSigma Partners,Interest Income,income,239.19,EUR
+2024-01-15,Conference registration,Travel & Events,expense,-805.03,EUR
+2024-01-16,Bonus payment — QQ4 performance,Salaries,expense,-9530.47,EUR
+2024-01-16,Office rent,Operations,expense,-87500.0,EUR
+2024-01-19,Audit fees,Legal & Compliance,expense,-2538.78,EUR
+2024-01-20,Salary disbursement,Salaries,expense,-12176.0,EUR
+2024-01-21,Audit fees,Legal & Compliance,expense,-1235.27,EUR
+2024-01-26,Bank interest,Interest Income,income,274.44,EUR
+2024-01-28,Bank interest,Interest Income,income,304.5,EUR
+2024-01-30,Monthly retainer — Acme Corp,Revenue,income,35446.22,EUR
+2024-02-04,Client invoice #INV-Q3,Revenue,income,45087.24,EUR
+2024-02-04,Print materials,Marketing,expense,-3826.43,EUR
+2024-02-06,Print materials,Marketing,expense,-7467.38,EUR
+2024-02-06,Project delivery payment,Revenue,income,20807.3,EUR
+2024-02-08,Cleaning services,Operations,expense,-506.69,EUR
+2024-02-10,Investment return QQ4,Interest Income,income,305.22,EUR
+2024-02-10,Marketing agency retainer,Marketing,expense,-7065.39,EUR
+2024-02-13,Marketing agency retainer,Marketing,expense,-1829.16,EUR
+2024-02-17,Marketing agency retainer,Marketing,expense,-2164.18,EUR
+2024-02-21,Bonus payment — QTechForward performance,Salaries,expense,-11763.44,EUR
+2024-02-22,Domain & hosting renewal,IT Infrastructure,expense,-4371.23,EUR
+2024-02-24,Conference registration,Travel & Events,expense,-593.91,EUR
+2024-02-25,Print materials,Marketing,expense,-2341.13,EUR
+2024-02-25,Service contract renewal,Revenue,income,47511.05,EUR
+2024-02-28,Monthly payroll — Q4 staff,Salaries,expense,-10804.95,EUR
+2024-02-29,Hardware purchase,IT Infrastructure,expense,-1549.98,EUR
+2024-03-02,Trade show registration,Marketing,expense,-2572.88,EUR
+2024-03-02,Service contract renewal,Revenue,income,27152.13,EUR
+2024-03-02,Bank interest,Interest Income,income,765.61,EUR
+2024-03-06,Strategy consulting — TechForward,Consulting Fees,income,19202.73,EUR
+2024-03-08,Financial advisory,Consulting Fees,income,8644.96,EUR
+2024-03-08,AWS monthly bill,IT Infrastructure,expense,-2720.34,EUR
+2024-03-08,Audit fees,Legal & Compliance,expense,-3583.02,EUR
+2024-03-09,AWS monthly bill,IT Infrastructure,expense,-1284.8,EUR
+2024-03-11,Utilities bill,Operations,expense,-1078.15,EUR
+2024-03-19,Cleaning services,Operations,expense,-2480.2,EUR
+2024-03-21,Technical consulting contract,Consulting Fees,income,5048.68,EUR
+2024-03-22,Flight booking — Sigma Partners,Travel & Events,expense,-812.45,EUR
+2024-03-23,Financial advisory,Consulting Fees,income,13275.21,EUR
+2024-03-24,Compliance certification,Legal & Compliance,expense,-1743.45,EUR
+2024-03-24,Office rent,Operations,expense,-2703.54,EUR
+2024-03-25,Conference registration,Travel & Events,expense,-203.88,EUR
+2024-03-25,Technical consulting contract,Consulting Fees,income,18793.12,EUR
+2024-04-01,Contract review,Legal & Compliance,expense,-3238.35,EUR
+2024-04-03,Project delivery payment,Revenue,income,24105.47,EUR
+2024-04-04,Cleaning services,Operations,expense,-105000.0,EUR
+2024-04-08,Monthly payroll — TechForward staff,Salaries,expense,-8320.77,EUR
+2024-04-08,Trade show registration,Marketing,expense,-6170.23,EUR
+2024-04-09,SaaS subscription — TechForward,IT Infrastructure,expense,-1755.43,EUR
+2024-04-15,Team offsite — hotel,Travel & Events,expense,-901.06,EUR
+2024-04-17,Compliance certification,Legal & Compliance,expense,-1212.59,EUR
+2024-04-18,Technical consulting contract,Consulting Fees,income,10934.48,EUR
+2024-04-18,Financial advisory,Consulting Fees,income,9902.69,EUR
+2024-04-21,Client invoice #INV-Orion Capital,Revenue,income,35271.31,EUR
+2024-04-24,Service contract renewal,Revenue,income,38101.16,EUR
+2024-04-24,Bonus payment — QAcme Corp performance,Salaries,expense,-13468.63,EUR
+2024-04-25,Digital ad campaign — Google,Marketing,expense,-2031.48,EUR
+2024-04-25,Utilities bill,Operations,expense,-2771.03,EUR
+2024-04-27,Service contract renewal,Revenue,income,43176.6,EUR
+2024-05-01,Monthly retainer — Q3,Revenue,income,88000.0,EUR
+2024-05-02,Client invoice #INV-Nexus Ltd,Revenue,income,23430.51,EUR
+2024-05-03,Flight booking — Q2,Travel & Events,expense,-1079.44,EUR
+2024-05-05,Digital ad campaign — Google,Marketing,expense,-1976.77,EUR
+2024-05-05,Office supplies,Operations,expense,-1655.65,EUR
+2024-05-05,Strategy consulting — Q2,Consulting Fees,income,14169.11,EUR
+2024-05-06,Service contract renewal,Revenue,income,36678.35,EUR
+2024-05-12,Compliance certification,Legal & Compliance,expense,-1478.8,EUR
+2024-05-14,Bank interest,Interest Income,income,633.37,EUR
+2024-05-15,Technical consulting contract,Consulting Fees,income,9278.74,EUR
+2024-05-15,Monthly payroll — Q3 staff,Salaries,expense,-9099.4,EUR
+2024-05-17,Bonus payment — QOrion Capital performance,Salaries,expense,-9476.88,EUR
+2024-05-22,Financial advisory,Consulting Fees,income,14535.27,EUR
+2024-05-22,Team offsite — hotel,Travel & Events,expense,-654.09,EUR
+2024-05-22,Financial advisory,Consulting Fees,income,8657.95,EUR
+2024-05-25,Financial advisory,Consulting Fees,income,12180.71,EUR
+2024-05-30,LinkedIn sponsored content,Marketing,expense,-3830.81,EUR
+2024-06-01,Conference registration,Travel & Events,expense,-1736.21,EUR
+2024-06-02,Investment return QOrion Capital,Interest Income,income,316.5,EUR
+2024-06-04,Domain & hosting renewal,IT Infrastructure,expense,-1682.77,EUR
+2024-06-05,Compliance certification,Legal & Compliance,expense,-2156.41,EUR
+2024-06-05,SaaS subscription — Orion Capital,IT Infrastructure,expense,-1768.26,EUR
+2024-06-09,Team offsite — hotel,Travel & Events,expense,-1291.18,EUR
+2024-06-15,Office supplies,Operations,expense,-1718.87,EUR
+2024-06-17,Office supplies,Operations,expense,-92000.0,EUR
+2024-06-18,Bank interest,Interest Income,income,426.15,EUR
+2024-06-20,Monthly payroll — TechForward staff,Salaries,expense,-13728.96,EUR
+2024-06-20,Legal counsel fees,Legal & Compliance,expense,-3625.59,EUR
+2024-06-21,Monthly payroll — Orion Capital staff,Salaries,expense,-8649.22,EUR
+2024-06-25,IT support contract,IT Infrastructure,expense,-4189.94,EUR
+2024-06-28,Investment return QAcme Corp,Interest Income,income,379.77,EUR
+2024-06-30,Team offsite — hotel,Travel & Events,expense,-939.98,EUR
+2024-07-05,Client dinner,Travel & Events,expense,-325.95,EUR
+2024-07-08,Domain & hosting renewal,IT Infrastructure,expense,-1462.54,EUR
+2024-07-14,Monthly retainer — Sigma Partners,Revenue,income,45050.76,EUR
+2024-07-16,Marketing agency retainer,Marketing,expense,-2783.06,EUR
+2024-07-22,LinkedIn sponsored content,Marketing,expense,-1531.98,EUR
+2024-07-23,Audit fees,Legal & Compliance,expense,-1267.62,EUR
+2024-07-23,Contract review,Legal & Compliance,expense,-2033.35,EUR
+2024-07-25,SaaS subscription — Q1,IT Infrastructure,expense,-3128.53,EUR
+2024-07-27,Marketing agency retainer,Marketing,expense,-1660.28,EUR
+2024-07-31,Marketing agency retainer,Marketing,expense,-6028.42,EUR
+2024-08-05,Investment return QTechForward,Interest Income,income,331.55,EUR
+2024-08-07,AWS monthly bill,IT Infrastructure,expense,-3188.24,EUR
+2024-08-08,Office supplies,Operations,expense,-604.57,EUR
+2024-08-09,Contract review,Legal & Compliance,expense,-2724.55,EUR
+2024-08-11,Financial advisory,Consulting Fees,income,19535.83,EUR
+2024-08-13,Monthly payroll — TechForward staff,Salaries,expense,-12994.81,EUR
+2024-08-14,Bank interest,Interest Income,income,168.54,EUR
+2024-08-17,AWS monthly bill,IT Infrastructure,expense,-4199.61,EUR
+2024-08-17,Office supplies,Operations,expense,-1554.7,EUR
+2024-08-18,Technical consulting contract,Consulting Fees,income,9460.3,EUR
+2024-08-21,Postage & courier,Operations,expense,-2503.54,EUR
+2024-08-22,Utilities bill,Operations,expense,-1162.2,EUR
+2024-08-23,Audit fees,Legal & Compliance,expense,-1568.17,EUR
+2024-08-24,Digital ad campaign — Google,Marketing,expense,-7121.4,EUR
+2024-08-28,Client invoice #INV-Orion Capital,Revenue,income,41215.85,EUR
+2024-08-31,Strategy consulting — TechForward,Consulting Fees,income,8887.87,EUR
+2024-09-03,Digital ad campaign — Google,Marketing,expense,-7052.55,EUR
+2024-09-04,Technical consulting contract,Consulting Fees,income,11533.62,EUR
+2024-09-05,Bonus payment — QBrightPath performance,Salaries,expense,-14845.89,EUR
+2024-09-06,Marketing agency retainer,Marketing,expense,-2910.55,EUR
+2024-09-10,Team offsite — hotel,Travel & Events,expense,-639.17,EUR
+2024-09-13,Bank interest,Interest Income,income,445.66,EUR
+2024-09-15,Strategy consulting — Nexus Ltd,Consulting Fees,income,8766.82,EUR
+2024-09-17,Strategy consulting — Nexus Ltd,Consulting Fees,income,6363.64,EUR
+2024-09-17,Monthly payroll — Q4 staff,Salaries,expense,-13959.4,EUR
+2024-09-22,Strategy consulting — Q4,Consulting Fees,income,18741.09,EUR
+2024-09-23,Financial advisory,Consulting Fees,income,14401.23,EUR
+2024-09-27,AWS monthly bill,IT Infrastructure,expense,-4878.53,EUR
+2024-09-27,Flight booking — TechForward,Travel & Events,expense,-1935.85,EUR
+2024-09-30,Client invoice #INV-Nexus Ltd,Revenue,income,46742.51,EUR
+2024-10-01,Salary disbursement,Salaries,expense,-14811.81,EUR
+2024-10-02,Bank interest,Interest Income,income,659.91,EUR
+2024-10-03,Investment return QQ2,Interest Income,income,742.95,EUR
+2024-10-10,Postage & courier,Operations,expense,-1180.87,EUR
+2024-10-11,Financial advisory,Consulting Fees,income,7321.95,EUR
+2024-10-11,Monthly retainer — Nexus Ltd,Revenue,income,33081.95,EUR
+2024-10-13,Contract review,Legal & Compliance,expense,-3825.14,EUR
+2024-10-14,Investment return QQ4,Interest Income,income,283.92,EUR
+2024-10-14,Monthly retainer — Q3,Revenue,income,18915.59,EUR
+2024-10-18,AWS monthly bill,IT Infrastructure,expense,-2505.52,EUR
+2024-10-18,Conference registration,Travel & Events,expense,-805.51,EUR
+2024-10-21,Client dinner,Travel & Events,expense,-1058.56,EUR
+2024-10-22,Monthly retainer — Q2,Revenue,income,41708.82,EUR
+2024-10-27,Project delivery payment,Revenue,income,49985.03,EUR
+2024-10-28,Bank interest,Interest Income,income,517.75,EUR
+2024-10-30,SaaS subscription — Nexus Ltd,IT Infrastructure,expense,-2153.68,EUR
+2024-10-31,IT support contract,IT Infrastructure,expense,-2644.44,EUR
+2024-11-01,Bonus payment — QQ2 performance,Salaries,expense,-10693.37,EUR
+2024-11-02,Project delivery payment,Revenue,income,46129.8,EUR
+2024-11-05,SaaS subscription — Q4,IT Infrastructure,expense,-908.63,EUR
+2024-11-06,Contract review,Legal & Compliance,expense,-2127.46,EUR
+2024-11-06,Monthly payroll — TechForward staff,Salaries,expense,-13444.54,EUR
+2024-11-06,Marketing agency retainer,Marketing,expense,-6429.85,EUR
+2024-11-07,LinkedIn sponsored content,Marketing,expense,-2069.87,EUR
+2024-11-08,Monthly payroll — Sigma Partners staff,Salaries,expense,-14633.13,EUR
+2024-11-09,Investment return QBrightPath,Interest Income,income,398.72,EUR
+2024-11-13,Utilities bill,Operations,expense,-2814.41,EUR
+2024-11-14,Cleaning services,Operations,expense,-1096.36,EUR
+2024-11-15,Legal counsel fees,Legal & Compliance,expense,-2821.86,EUR
+2024-11-16,Domain & hosting renewal,IT Infrastructure,expense,-4335.01,EUR
+2024-11-18,Project delivery payment,Revenue,income,20310.45,EUR
+2024-11-20,Team offsite — hotel,Travel & Events,expense,-1692.83,EUR
+2024-11-22,Strategy consulting — Q4,Consulting Fees,income,6538.81,EUR
+2024-11-23,Salary disbursement,Salaries,expense,-8175.08,EUR
+2024-11-23,Investment return QAcme Corp,Interest Income,income,253.73,EUR
+2024-11-24,Contract review,Legal & Compliance,expense,-890.43,EUR
+2024-11-25,Conference registration,Travel & Events,expense,-444.26,EUR
+2024-11-26,Strategy consulting — Nexus Ltd,Consulting Fees,income,11722.62,EUR
+2024-11-29,Domain & hosting renewal,IT Infrastructure,expense,-3386.83,EUR
+2024-12-02,Investment return QSigma Partners,Interest Income,income,321.46,EUR
+2024-12-03,Bonus payment — QQ4 performance,Salaries,expense,-9986.5,EUR
+2024-12-04,Compliance certification,Legal & Compliance,expense,-741.35,EUR
+2024-12-04,Print materials,Marketing,expense,-3975.97,EUR
+2024-12-06,Flight booking — Q4,Travel & Events,expense,-1419.17,EUR
+2024-12-07,Bonus payment — QQ1 performance,Salaries,expense,-10475.75,EUR
+2024-12-08,Contract review,Legal & Compliance,expense,-1335.4,EUR
+2024-12-08,Digital ad campaign — Google,Marketing,expense,-2867.64,EUR
+2024-12-08,Monthly payroll — Q2 staff,Salaries,expense,-11947.79,EUR
+2024-12-10,Bonus payment — QOrion Capital performance,Salaries,expense,-8424.29,EUR
+2024-12-11,LinkedIn sponsored content,Marketing,expense,-4578.22,EUR
+2024-12-12,Investment return QAcme Corp,Interest Income,income,160.86,EUR
+2024-12-14,Bonus payment — QTechForward performance,Salaries,expense,-12771.97,EUR
+2024-12-18,Strategy consulting — TechForward,Consulting Fees,income,9368.89,EUR
+2024-12-18,Hardware purchase,IT Infrastructure,expense,-3738.88,EUR
+2024-12-24,SaaS subscription — Q4,IT Infrastructure,expense,-4020.97,EUR
+2024-12-25,Monthly payroll — Q3 staff,Salaries,expense,-12263.92,EUR
+2024-12-26,Domain & hosting renewal,IT Infrastructure,expense,-3369.05,EUR
+2024-12-27,Marketing agency retainer,Marketing,expense,-1449.6,EUR
+2024-12-27,IT support contract,IT Infrastructure,expense,-3752.55,EUR
+2024-12-28,Postage & courier,Operations,expense,-1588.72,EUR
